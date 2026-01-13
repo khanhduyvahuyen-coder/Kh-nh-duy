@@ -1,2 +1,1 @@
-# Kh-nh-duy
-Hello
+loadstring(game:HttpGet('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'))()
